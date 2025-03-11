@@ -16,11 +16,12 @@
 6. [Conclusion](#💡-conclusion)
 
 </div>
+
+
 ---
-
-
 ### Retrieval Augmented Generation (RAG)
- is an advanced AI technique that combines the power of **retrieval** and **generation**. Instead of just generating answers based on its pre-trained knowledge, a RAG model first retrieves relevant external information and then generates a response, making it especially useful for tasks requiring up-to-date or domain-specific information.
+ RAG is an advanced AI technique that combines the power of **retrieval** and **generation**. Instead of just generating answers based on its pre-trained knowledge, a RAG model first retrieves relevant external information and then generates a response, making it especially useful for tasks requiring up-to-date or domain-specific information.
+![](https://www.clarifai.com/blog/what-is-rag-retrieval-augmented-generation)
 
 
 ---
