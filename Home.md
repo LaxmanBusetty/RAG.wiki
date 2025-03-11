@@ -1,9 +1,9 @@
-**Retrieval-Augmented Generation (RAG) Workshop 🚀**
+# Retrieval Augmented Generation (RAG) 🚀
   
 
--📑 Table of Contents
+## 📑 Table of Contents
 
-1. [Introduction to RAG](#Retrieval-augmented-generation-rag-workshop-🚀)
+1. [Introduction to RAG](#Retrieval-Augmented-Generation-(RAG))
 2. [Types of RAG Systems](#🧠-types-of-rag-systems)
    - [Term-Based Retrieval](#1-term-based-retrieval)
    - [Embedded-Based Retrieval](#2-embedded-based-retrieval)
@@ -16,12 +16,15 @@
 6. [Conclusion](#💡-conclusion)
 
 </div>
+---
 
 
-**Retrieval-Augmented Generation (RAG)** is an advanced AI technique that combines the power of **retrieval** and **generation**. Instead of just generating answers based on its pre-trained knowledge, a RAG model first retrieves relevant external information and then generates a response, making it especially useful for tasks requiring up-to-date or domain-specific information.
+### Retrieval Augmented Generation (RAG)
+ is an advanced AI technique that combines the power of **retrieval** and **generation**. Instead of just generating answers based on its pre-trained knowledge, a RAG model first retrieves relevant external information and then generates a response, making it especially useful for tasks requiring up-to-date or domain-specific information.
 
 
- **🧠 Types of RAG Systems**
+---
+ ###  🧠 Types of RAG Systems
 
 RAG models can be categorized based on how they retrieve information:
 
@@ -37,58 +40,49 @@ RAG models can be categorized based on how they retrieve information:
 - *Pros:* Captures semantic meaning, effective with large datasets, supports complex queries.
 - *Cons:* Requires more computational resources and a pre-trained embedding model.
 
-*📊 Vector Databases*
+**📊 Vector Databases**
 
 - Vector databases, like **FAISS**, **Pinecone**, and **Weaviate**, store embeddings and allow fast similarity search.
 - They are optimized for searching high-dimensional vectors and are essential for large-scale embedded-based RAG systems.
 
 ---
 
-*📏 Evaluating RAG Models*
+### 📏 Evaluating RAG Models
 
 Evaluating a RAG model involves assessing both the retrieval and generation components:
 
-**1. Retrieval Evaluation**
+### 1. Retrieval Evaluation
 
-- '''Precision@k:''' Measures the relevancy of the top-k retrieved documents.
-- '''Recall@k:''' Measures how well the retrieval system finds all relevant documents.
+- Precision@k: Measures the relevancy of the top-k retrieved documents.
+- Recall@k: Measures how well the retrieval system finds all relevant documents.
 
-**2. Generation Evaluation**
+### 2. Generation Evaluation
 
-- '''BLEU Score:''' Measures the similarity between generated and reference texts.
-- '''ROUGE Score:''' Compares the overlap of n-grams between generated and reference texts.
-- '''F1 Score:''' Balances precision and recall for generated responses.
-
----
-
-== ⚖️ Comparison: Term-Based vs. Embedded-Based Retrieval ==
-
-{| class="wikitable"
-|-
-! Feature !! Term-Based !! Embedded-Based
-|-
-| '''Technique''' || Keyword Matching || Semantic Matching
-|-
-| '''Model Type''' || TF-IDF, BM25 || Sentence Transformers
-|-
-| '''Handling Synonyms''' || Poor || Excellent
-|-
-| '''Contextual Search''' || Limited || Strong
-|-
-| '''Resource Intensity''' || Low || High
-|}
+- BLEU Score: Measures the similarity between generated and reference texts.
+- ROUGE Score: Compares the overlap of n-grams between generated and reference texts.
+- F1 Score: Balances precision and recall for generated responses.
 
 ---
+ ### ⚖️ Comparison: Term-Based vs. Embedded-Based Retrieval
 
-== ✅ Advantages of RAG Models ==
-
-- '''Enhanced Accuracy:''' Combines retrieval and generation, leading to more accurate responses.
-- '''Up-to-Date Knowledge:''' Can fetch external, recent information instead of relying solely on static knowledge.
-- '''Flexibility:''' Can handle a wide range of queries, from factual to conversational.
-
+| Feature                | Term-Based       | Embedded-Based        |
+|------------------------|-----------------|-----------------------|
+| **Technique**         | Keyword Matching | Semantic Matching     |
+| **Model Type**        | TF-IDF, BM25     | Sentence Transformers |
+| **Handling Synonyms** | Poor             | Excellent             |
+| **Contextual Search** | Limited          | Strong               |
+| **Resource Intensity** | Low              | High                 |
 ---
 
-=== 💡 Conclusion ===
+
+### ✅ Advantages of RAG Models
+
+- Enhanced Accuracy: Combines retrieval and generation, leading to more accurate responses.
+- Up-to-Date Knowledge: Can fetch external, recent information instead of relying solely on static knowledge.
+- Flexibility: Can handle a wide range of queries, from factual to conversational.
+
+---
+ ### 💡 Conclusion
 
 RAG models bridge the gap between traditional search engines and generative AI, offering a hybrid approach that is both powerful and flexible. Whether you choose a term-based or embedded-based approach depends on your specific needs, dataset size, and computational resources.
 
